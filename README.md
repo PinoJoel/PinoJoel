@@ -17,7 +17,7 @@ Con experiencia desde 2023 en sistemas crediticios desarrollados en **Oracle APE
 
 | Proyecto | Tipo de Pruebas | Stack & Artefactos Destacados | Repositorio |
 | :--- | :--- | :--- | :--- |
-| **ParaBank E2E Suite (Playwright)** | Automatización E2E Financiera | Playwright, JavaScript, Page Object Model (POM), Reportes HTML, CI con GitHub Actions | *(Próximamente)* |
+| **ParaBank E2E Suite (Playwright)** | Automatización E2E Financiera | Playwright, JavaScript, Page Object Model (POM), Reportes HTML, CI con GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/parabank-playwright-e2e) |
 | **QA Agent & SSD Framework** | Metodología SSD & QA Automatizado | Flujo estructurado SSD, generación de casos de prueba, ejecución automatizada y reportes HTML | *(Próximamente)* |
 | **API Testing Automation** | Automatización API REST & CI/CD | Postman / Newman (o Playwright API), validaciones JSON Schema, ejecución en GitHub Actions | *(Próximamente)* |
 | **TestCases Grimoldi (`Sprint-N-3`)** | QA Funcional & Diseño de Casos | Diseño de casos de prueba, matriz de cobertura y documentación HTML | [Ver Proyecto](https://github.com/PinoJoel/Sprint-N-3) |
