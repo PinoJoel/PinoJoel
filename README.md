@@ -20,6 +20,9 @@ Con experiencia desde 2023 en sistemas crediticios desarrollados en **Oracle APE
 | **ParaBank E2E Suite (Playwright)** | Automatización E2E Financiera | Playwright, JavaScript, Page Object Model (POM), Reportes HTML, CI con GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/parabank-playwright-e2e) |
 | **QA Agent & SSD Framework** | Metodología SSD & QA Automatizado | Quality Gates SSD, trazabilidad REQ→TC, exportador QMetry/Jira CSV, reporte HTML y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/qa-agent-ssd-framework) |
 | **API Testing Automation** | Automatización API REST & CI/CD | Playwright APIRequestContext, JavaScript, Contract Validation, SLA, Reportes HTML y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/api-testing-automation) |
+| **SauceDemo E2E (Selenium + Python)** | Automatización E2E Web | Python, Selenium WebDriver, Pytest, Page Object Model (POM), Reporte HTML y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/saucedemo-selenium-python) |
+| **Postman + Newman API CI** | Automatización Postman en CI/CD | Postman Collection v2.1, Newman CLI, Chaining, Reporte HTML Extra y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/postman-newman-api-ci) |
+| **SQL Financial Data Quality QA** | QA de Bases de Datos & Integridad | Reglas SQL financieras (conciliación de saldos, préstamos, integridad referencial) y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/sql-data-quality-qa) |
 | **TestCases Grimoldi (`Sprint-N-3`)** | QA Funcional & Diseño de Casos | Diseño de casos de prueba, matriz de cobertura y documentación HTML | [Ver Proyecto](https://github.com/PinoJoel/Sprint-N-3) |
 
 ---
