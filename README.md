@@ -2,7 +2,7 @@
 
 ## Sobre mí 👋
 
-¡Hola! Soy **Joel Pino**, **QA Automation Engineer & SDET** enfocado en blindar plataformas financieras y aplicaciones web mediante automatización moderna, **metodología SSD** y validación integral de calidad.
+Hola! Soy **Joel Pino**, Automatizador de pruebas enfocadas en blindar plataformas financieras y aplicaciones web mediante automatización moderna, **metodología SSD** y validación integral de calidad.
 
 Con experiencia desde 2023 en sistemas crediticios desarrollados en **Oracle APEX**, lideré la evolución desde QA Manual hacia la automatización de pruebas End-to-End con **Playwright**, integrando flujos estructurados con **Jira** y **QMetry**, pruebas exhaustivas de **APIs REST (Postman)** y validaciones en bases de datos **Oracle PL/SQL**.
 
