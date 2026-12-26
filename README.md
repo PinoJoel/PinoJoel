@@ -26,7 +26,6 @@ Con experiencia desde 2023 en sistemas crediticios desarrollados en **Oracle APE
 | **SQL Financial Data Quality QA** | QA de Bases de Datos & Integridad | Reglas SQL financieras (conciliación de saldos, préstamos, integridad referencial) y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/sql-data-quality-qa) |
 | **k6 Performance & Load Testing** | Pruebas de Carga & SLA | Grafana k6, Stages (ramp-up), Thresholds (p95/error rate), Reporte HTML y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/k6-load-testing-ci) |
 | **Playwright Network Mocking** | Resiliencia UI & Intercepción | Playwright `page.route()`, simulación HTTP 500, latencia, empty states y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/playwright-network-mocking) |
-| **TestCases Grimoldi (`Sprint-N-3`)** | QA Funcional & Diseño de Casos | Diseño de casos de prueba, matriz de cobertura y documentación HTML | [Ver Proyecto](https://github.com/PinoJoel/Sprint-N-3) |
 
 ---
 
