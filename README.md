@@ -2,7 +2,7 @@
 
 ## Sobre mí 👋
 
-Hola! Soy **Joel Pino**, Automatizador de pruebas enfocadas en blindar plataformas financieras y aplicaciones web mediante automatización moderna, **metodología SSD** y validación integral de calidad.
+¡Hola! Soy **Joel Pino**, **QA Automation Engineer & SDET** enfocado en blindar plataformas financieras y aplicaciones web mediante automatización moderna, **metodología SSD** y validación integral de calidad.
 
 Con experiencia desde 2023 en sistemas crediticios desarrollados en **Oracle APEX**, lideré la evolución desde QA Manual hacia la automatización de pruebas End-to-End con **Playwright**, integrando flujos estructurados con **Jira** y **QMetry**, pruebas exhaustivas de **APIs REST (Postman)** y validaciones en bases de datos **Oracle PL/SQL**.
 
@@ -17,6 +17,7 @@ Con experiencia desde 2023 en sistemas crediticios desarrollados en **Oracle APE
 
 | Proyecto | Tipo de Pruebas | Stack & Artefactos Destacados | Repositorio |
 | :--- | :--- | :--- | :--- |
+| **Oracle APEX Playwright Framework** | E2E Oracle APEX (IG, LOV, Modales) | Playwright, TypeScript, POM, SQL Seeding, Reporte HTML, GitHub Secrets y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/apex-playwright-framework) |
 | **ParaBank E2E Suite (Playwright)** | Automatización E2E Financiera | Playwright, JavaScript, Page Object Model (POM), Reportes HTML, CI con GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/parabank-playwright-e2e) |
 | **QA Agent & SSD Framework** | Metodología SSD & QA Automatizado | Quality Gates SSD, trazabilidad REQ→TC, exportador QMetry/Jira CSV, reporte HTML y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/qa-agent-ssd-framework) |
 | **API Testing Automation** | Automatización API REST & CI/CD | Playwright APIRequestContext, JavaScript, Contract Validation, SLA, Reportes HTML y GitHub Actions | [Ver Proyecto](https://github.com/PinoJoel/api-testing-automation) |
